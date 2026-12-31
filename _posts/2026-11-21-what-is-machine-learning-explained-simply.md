@@ -77,4 +77,4 @@ It is easy to imagine that machine learning "thinks". In reality, it finds stati
 
 *If you are a student starting out, which everyday app would you like to understand better? Tell me, and it may become a future post.*
 
-*Dr. Aanchal Vij is an Assistant Professor in Computer Science and Engineering. Questions or ideas for topics are welcome at aanchal.vij04@gmail.com.*
+*Dr. Aanchal Vij is an Assistant Professor in Computer Science and Engineering. Questions or ideas for topics are welcome at dr.aanchalvij@gmail.com.*

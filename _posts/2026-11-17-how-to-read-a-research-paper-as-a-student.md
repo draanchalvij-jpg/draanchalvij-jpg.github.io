@@ -77,7 +77,7 @@ Choose one paper from your area and a timer. Do Pass 1 in 10 minutes and write t
 
 how to read a research paper, research skills for students, literature review, undergraduate research, critical reading, academic writing, computer science research.
 
-If you would like me to cover a topic, such as writing your first literature review or choosing a research problem, write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com). You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).
+If you would like me to cover a topic, such as writing your first literature review or choosing a research problem, write to me at [dr.aanchalvij@gmail.com](mailto:dr.aanchalvij@gmail.com). You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).
 
 Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

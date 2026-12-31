@@ -82,7 +82,7 @@ Spend 20 minutes on this checklist: turn on 2FA for your email, change any reuse
 
 cyber safety for students, online safety tips, phishing awareness, strong passwords, two-factor authentication, public Wi-Fi safety, cyber security basics, computer networks, digital literacy.
 
-*Is there a topic in cyber safety you would like explained next? Write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
+*Is there a topic in cyber safety you would like explained next? Write to me at [dr.aanchalvij@gmail.com](mailto:dr.aanchalvij@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
 
 Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

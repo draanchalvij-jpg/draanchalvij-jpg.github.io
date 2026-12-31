@@ -67,7 +67,7 @@ Some routers do not reply to these tests, so a few lines may show asterisks. Tha
 
 how the internet works, computer networks for beginners, DNS, IP address, packets, TCP/IP, HTTP and HTTPS, routers, ping and traceroute, Internet of Things for students.
 
-If you are a student, teacher or professional and want to suggest what I should write about next, write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com). You can also read about my [teaching approach](/#teaching).
+If you are a student, teacher or professional and want to suggest what I should write about next, write to me at [dr.aanchalvij@gmail.com](mailto:dr.aanchalvij@gmail.com). You can also read about my [teaching approach](/#teaching).
 
 Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

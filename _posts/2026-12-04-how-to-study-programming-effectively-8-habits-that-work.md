@@ -80,7 +80,7 @@ AI assistants can explain an error, suggest an approach or give an example. Used
 
 how to learn programming, programming for beginners, study tips for computer science students, debugging tips, coding practice, learn to code, programming projects for students, computer science education.
 
-*What do you find hardest when learning to code? Write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
+*What do you find hardest when learning to code? Write to me at [dr.aanchalvij@gmail.com](mailto:dr.aanchalvij@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
 
 Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

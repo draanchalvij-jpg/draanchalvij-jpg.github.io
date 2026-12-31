@@ -107,7 +107,7 @@ Keep the page somewhere you will see it, and look at it again on 31 January.
 
 new year study plan, goal setting for students, computer science roadmap, how to plan learning, study habits, project-based learning, SMART goals for students, career planning for engineering students.
 
-*What is your main learning goal for 2027? Write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com). Your questions may become future posts. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
+*What is your main learning goal for 2027? Write to me at [dr.aanchalvij@gmail.com](mailto:dr.aanchalvij@gmail.com). Your questions may become future posts. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
 
 *Wishing all my students and readers a happy and productive New Year.*
 

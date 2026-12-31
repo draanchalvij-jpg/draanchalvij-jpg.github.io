@@ -73,7 +73,7 @@ This one project teaches sensors, programming, networking and basic data analysi
 
 Internet of Things, IoT for beginners, sensors and actuators, smart home, MQTT, ESP32, wireless sensor networks, IoT security, computer science projects for students.
 
-*Which everyday device would you like me to explain next? Write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
+*Which everyday device would you like me to explain next? Write to me at [dr.aanchalvij@gmail.com](mailto:dr.aanchalvij@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
 
 Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

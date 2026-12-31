@@ -65,7 +65,7 @@ For teachers and students who want something concrete, here is what I try to do 
 
 For readers searching on these topics: computer science education, higher education in India, active learning, outcome-based education (OBE), NEP 2020, NAAC and NBA accreditation, student mentoring, hands-on learning, and teaching with AI tools.
 
-I would like to hear how others balance these ideas, whether you are a teacher, a student or someone in industry. You can write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com), or read more about my [teaching approach](/#teaching).
+I would like to hear how others balance these ideas, whether you are a teacher, a student or someone in industry. You can write to me at [dr.aanchalvij@gmail.com](mailto:dr.aanchalvij@gmail.com), or read more about my [teaching approach](/#teaching).
 
 Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

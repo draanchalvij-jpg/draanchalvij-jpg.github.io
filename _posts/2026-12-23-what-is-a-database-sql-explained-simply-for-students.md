@@ -127,7 +127,7 @@ Install SQLite or use a free online SQL playground. Create a `students` table li
 
 what is a database, SQL for beginners, DBMS basics, relational database, primary key and foreign key, SQL joins, database design, computer science for students, interview questions on SQL.
 
-*Which topic in databases should I explain next? Write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
+*Which topic in databases should I explain next? Write to me at [dr.aanchalvij@gmail.com](mailto:dr.aanchalvij@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
 
 Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India
