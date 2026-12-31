@@ -69,5 +69,5 @@ how the internet works, computer networks for beginners, DNS, IP address, packet
 
 If you are a student, teacher or professional and want to suggest what I should write about next, write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com). You can also read about my [teaching approach](/#teaching).
 
-Aanchal Vij
+Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

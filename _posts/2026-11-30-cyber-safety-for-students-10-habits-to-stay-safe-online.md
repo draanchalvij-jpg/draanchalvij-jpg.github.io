@@ -84,5 +84,5 @@ cyber safety for students, online safety tips, phishing awareness, strong passwo
 
 *Is there a topic in cyber safety you would like explained next? Write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com) and it may become a future post. You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).*
 
-Aanchal Vij
+Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

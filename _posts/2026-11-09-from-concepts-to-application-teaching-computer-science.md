@@ -67,5 +67,5 @@ For readers searching on these topics: computer science education, higher educat
 
 I would like to hear how others balance these ideas, whether you are a teacher, a student or someone in industry. You can write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com), or read more about my [teaching approach](/#teaching).
 
-Aanchal Vij
+Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India

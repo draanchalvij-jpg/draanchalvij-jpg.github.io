@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {%- capture pagedesc -%}{% if page.description %}{{ page.description }}{% elsif page.excerpt %}{{ page.excerpt | strip_html | normalize_whitespace | truncate: 160 }}{% else %}{{ site.description }}{% endif %}{%- endcapture -%}
-<title>{% if page.title %}{{ page.title | escape }} | Aanchal Vij{% else %}Aanchal Vij{% endif %}</title>
+<title>{% if page.title %}{{ page.title | escape }} | Dr. Aanchal Vij{% else %}Dr. Aanchal Vij{% endif %}</title>
 <meta name="description" content="{{ pagedesc | escape }}">
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
@@ -25,7 +25,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <nav class="wrap" aria-label="Main">
-    <a class="brand" href="/">Aanchal Vij</a>
+    <a class="brand" href="/">Dr. Aanchal Vij</a>
     <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
     <ul id="links">
       <li><a href="/#about">About</a></li>
@@ -50,7 +50,7 @@
 <main id="main">
 {{ content }}
 </main>
-<footer class="wrap">&copy; {{ "now" | date: "%Y" }} Aanchal Vij. School of Computer Science and Engineering, IILM University, Greater Noida, India.</footer>
+<footer class="wrap">&copy; {{ "now" | date: "%Y" }} Dr. Aanchal Vij. School of Computer Science and Engineering, IILM University, Greater Noida, India.</footer>
 <script>
 // Mobile menu for blog pages
 const menu = document.querySelector(".menu"), links = document.getElementById("links");

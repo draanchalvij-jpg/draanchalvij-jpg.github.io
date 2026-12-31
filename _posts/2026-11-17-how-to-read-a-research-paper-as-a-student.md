@@ -79,5 +79,5 @@ how to read a research paper, research skills for students, literature review, u
 
 If you would like me to cover a topic, such as writing your first literature review or choosing a research problem, write to me at [aanchal.vij04@gmail.com](mailto:aanchal.vij04@gmail.com). You can also read about my [teaching approach](/#teaching) and my [publications](/#publications).
 
-Aanchal Vij
+Dr. Aanchal Vij
 Assistant Professor, School of Computer Science and Engineering, IILM University, Greater Noida, India
